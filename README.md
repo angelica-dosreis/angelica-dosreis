@@ -1,4 +1,4 @@
-# ¡Hola! 👋 Soy Angélica Dos Reis
+# 👋 Hola, soy Angélica Dos Reis
 
 🎓 **Licenciada en Administración** | 💻 **Estudiante de Desarrollo de Software**
 
